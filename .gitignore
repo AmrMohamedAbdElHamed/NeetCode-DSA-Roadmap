@@ -1,0 +1,8 @@
+*.class
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+# Local sandbox file for testing main()
+Test.java
