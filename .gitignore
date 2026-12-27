@@ -1,8 +1,6 @@
 *.class
+*.iml
+.idea/
 .vscode/
-.settings/
-.project
-.classpath
-bin/
-# Local sandbox file for testing main()
-Test.java
+out/
+src/Test.java
